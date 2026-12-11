@@ -1,0 +1,14 @@
+{
+  "domain": "llama_swap",
+  "name": "llama-swap",
+  "codeowners": [
+    "@maxcerny"
+  ],
+  "config_flow": true,
+  "documentation": "https://github.com/maxcerny/ha-llama-swap",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "issue_tracker": "https://github.com/maxcerny/ha-llama-swap/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}
